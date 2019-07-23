@@ -4,18 +4,18 @@
 
 1 - Installer [NodeJS](https://nodejs.org/en/download)
 
-2 - Installer Grunt: `install -g grunt`
+2 - Installer Grunt: `install -g grunt`  (Attention au proxy)
 
-3 - Installer ionic: `install -g ionic`
+3 - Installer ionic: `install -g ionic`  (Attention au proxy)
 
 4 - Creer/Avoir un compte google et demander à être ajouter au [projet firebase](https://console.firebase.google.com/u/0/project/chassetresor-9bb8a/overview)
 
 5 - Creer/avoir un compte github.com et demander à être ajouter au [projet github](https://github.com/schassande/chassetresor)
 Dans le paramétrage de son compte github, ajouter sa clé SSH pour faciliter les opérations.
 
-6 - Cloner le depot Git: `git clone git@github.com:schassande/chassetresor.git
+6 - Cloner le depot Git en ssh: `git clone git@github.com:schassande/chassetresor.git` (ou en HTTPS)
 
-7 - Télécharger les dépendances `npm install`
+7 - Télécharger les dépendances `npm install` (Attention au proxy)
 
 8 - Insérer la clé API firebase
 Dans le répertoire `mobile`, creer un fichier `firebase-config.json` avec ce contenu:
