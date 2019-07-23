@@ -46,12 +46,6 @@ Dead line recette: fin oct
 
 
 
-Page login
-Page de scan
-Page Home
-Page saisie de reponse à la question 
-Page de saisie de la reponse globale
-Page admin liste des joueurs
 
 
 Collections :
