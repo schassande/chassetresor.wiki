@@ -26,7 +26,7 @@ Dans le répertoire `mobile`, creer un fichier `firebase-config.json` avec ce co
 ~~~~
 Remplacer la valeur de la clé par la vraie valeur récupérable dans sur [la page settings general de la console du projet firebase](https://console.firebase.google.com/u/0/project/chassetresor-9bb8a/settings/general/)
 
-Dans le répertoire mobile, lancer la commande: `./replace.build.js`
+Dans le répertoire mobile, lancer la commande: `node ./replace.build.js`
 
 ## Développement en mode simulateur
 
