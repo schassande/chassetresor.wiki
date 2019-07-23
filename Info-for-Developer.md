@@ -4,9 +4,9 @@
 
 1 - Installer [NodeJS](https://nodejs.org/en/download)
 
-2 - Installer Grunt: `install -g grunt`  (Attention au proxy)
+2 - Installer Grunt: `npm install -g grunt`  (Attention au proxy)
 
-3 - Installer ionic: `install -g ionic`  (Attention au proxy)
+3 - Installer ionic: `npm install -g ionic`  (Attention au proxy)
 
 4 - Creer/Avoir un compte google et demander à être ajouter au [projet firebase](https://console.firebase.google.com/u/0/project/chassetresor-9bb8a/overview)
 
